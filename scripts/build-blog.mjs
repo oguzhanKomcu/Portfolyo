@@ -14,7 +14,7 @@ import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const SITE_URL = 'https://www.ogikom.com';
+const SITE_URL = 'https://www.oguzhankomcu.com.tr';
 const AUTHOR = 'Oğuzhan Kömcü';
 const BLOG_DESCRIPTION = 'Oğuzhan Kömcü\'nün .NET, C#, yazılım ve yapay zeka üzerine yazıları.';
 const DEFAULT_IMAGE = 'img/oguzhanpp.jpg';
